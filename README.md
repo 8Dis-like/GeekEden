@@ -16,6 +16,8 @@ Welcome to **GeekEden**, a curated repository for in-depth technical blogs and a
 ### Game Development
 - [MMO Tech Stack & ECS vs OOP Architecture (EN)](docs/game-dev/ecs-vs-oop-mmo-architecture-en.md)
 - [MMO 技术栈解析与 ECS vs OOP 架构深度对比 (ZH)](docs/game-dev/ecs-vs-oop-mmo-architecture-zh.md)
+- [MMO Full-Stack Architecture & AI Integration Trends (EN)](docs/game-dev/mmo-tech-stack-ai-integration-en.md)
+- [现代 MMO 全栈技术架构演进与 AI 融合趋势 (ZH)](docs/game-dev/mmo-tech-stack-ai-integration-zh.md)
 - [C++ Game Prototype: Snake Logic & A* Auto-Routing (EN)](docs/game-dev/snake-ai-a-star-en.md)
 - [C++ 游戏原型综合开发：贪吃蛇逻辑与 A* 自动寻路 (ZH)](docs/game-dev/snake-ai-a-star-zh.md)
 
@@ -50,6 +52,8 @@ Designed and maintained by [@8Dis-like](https://github.com/8Dis-like).
 ### 游戏开发
 - [MMO 技术栈解析与 ECS vs OOP 架构深度对比 (ZH)](docs/game-dev/ecs-vs-oop-mmo-architecture-zh.md)
 - [MMO Tech Stack & ECS vs OOP Architecture (EN)](docs/game-dev/ecs-vs-oop-mmo-architecture-en.md)
+- [现代 MMO 全栈技术架构演进与 AI 融合趋势 (ZH)](docs/game-dev/mmo-tech-stack-ai-integration-zh.md)
+- [MMO Full-Stack Architecture & AI Integration Trends (EN)](docs/game-dev/mmo-tech-stack-ai-integration-en.md)
 - [C++ 游戏原型综合开发：贪吃蛇逻辑与 A* 自动寻路 (ZH)](docs/game-dev/snake-ai-a-star-zh.md)
 - [C++ Game Prototype: Snake Logic & A* Auto-Routing (EN)](docs/game-dev/snake-ai-a-star-en.md)
 
